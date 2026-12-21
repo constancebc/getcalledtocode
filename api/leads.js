@@ -13,10 +13,10 @@ module.exports = async (req,res) => {
  const count=await db.incr(key); if(count===1) await db.expire(key,120);
  if(count>20) return res.status(429).json({error:'Please wait a minute and try again.'});
  if(req.method==='POST') {
- const {name,email,phone,consent,website}=req.body || {};
+ const {name,email,phone,website}=req.body || {};
  if(website) return res.status(400).json({error:'Invalid submission.'});
- if(typeof name!=='string'||!name.trim()||name.length>120||typeof email!=='string'||email.length>254||!/^\S+@\S+\.\S+$/.test(email)||typeof phone!=='string'||!/^[+()\d\s.-]{7,30}$/.test(phone)||consent!==true) return res.status(400).json({error:'Please enter your name, valid email, phone number, and consent.'});
- await db.lpush('calledtocode:leads',JSON.stringify({id:crypto.randomUUID(),name:name.trim(),email:email.trim().toLowerCase(),phone:phone.trim(),createdAt:new Date().toISOString(),consent:true}));
+ if(typeof name!=='string'||!name.trim()||name.length>120||typeof email!=='string'||email.length>254||!/^\S+@\S+\.\S+$/.test(email)||typeof phone!=='string'||!/^[+()\d\s.-]{7,30}$/.test(phone)) return res.status(400).json({error:'Please enter your name, valid email, phone number.'});
+ await db.lpush('calledtocode:leads',JSON.stringify({id:crypto.randomUUID(),name:name.trim(),email:email.trim().toLowerCase(),phone:phone.trim(),createdAt:new Date().toISOString(),consent:false}));
  return res.status(201).json({redirect:'https://base44.affcon.io/?subid=called-to-code'});
  }
  if(req.method!=='GET') return res.status(405).end();
