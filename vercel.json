@@ -4,31 +4,10 @@
   "buildCommand": "",
   "outputDirectory": "dist",
   "cleanUrls": true,
-  "rewrites": [
-    {
-      "source": "/calledtocode/classroom",
-      "destination": "/api/course"
-    }
-  ],
-  "functions": {
-    "api/course.js": {
-      "includeFiles": "private/**"
-    }
-  },
   "redirects": [
     {
       "source": "/calledtocode",
       "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/fund",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/prototype-builder",
-      "destination": "/prompt-builder",
       "permanent": true
     }
   ]
