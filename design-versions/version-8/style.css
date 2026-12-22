@@ -32,3 +32,6 @@ main{padding-bottom:340px}@media(max-width:760px){main{padding-bottom:280px}}
 .hero-copy{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:280px;padding:48px 30px 30px;text-align:center}.chapter-panel{width:100%;padding:0 0 18px;margin:0 auto;text-align:center}.chapter-panel h1{width:100%;text-align:center}.hero-copy .intro{margin:0 auto;text-align:center}.chapter-accent{margin:0 0 16px}@media(max-width:760px){.hero-copy{min-height:265px;padding:42px 24px 28px}.chapter-panel{padding-bottom:18px}}
 
 .card label,.card input,.card input::placeholder{text-align:left}.card button{text-align:center}
+
+/* Explicitly center both headline lines within the arch. */
+.hero-copy .chapter-panel{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;margin-left:auto;margin-right:auto}.hero-copy .chapter-panel h1{display:block;width:100%;margin:0 auto!important;padding:0;text-align:center!important}.hero-copy .chapter-panel h1 em{display:block;text-align:center;font-style:italic}.hero-copy .chapter-panel h1 br{display:none}
