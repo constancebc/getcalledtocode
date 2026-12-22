@@ -1,1 +1,7 @@
-{"private":true,"dependencies":{"@upstash/redis":"^1.34.3","exceljs":"^4.4.0"}}
+{
+  "private": true,
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "firebase-admin": "^13.0.0"
+  }
+}

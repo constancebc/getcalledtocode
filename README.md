@@ -1,8 +1,13 @@
 # Get Called to Code
 
-Free course signup landing page for https://getcalledtocode.com. Deploy with Vercel, framework Other, root directory ./, output directory dist.
+Static landing page and server-side signup API deployed on Vercel (framework Other, output dist).
 
-## Signup manager
-The public page now captures first name, email, phone, and consent, saves them, then redirects to Base44. `/manager` provides a password login and a real Excel (.xlsx) download. Password defaults to the requested `28`; set MANAGER_PASSWORD to override it. Credentials are held only in browser memory and sent via Authorization headers, never URLs.
+## Firestore connection
 
-Connect an Upstash Redis database from Vercel Storage/Marketplace to this project and enable its production environment variables: UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN (KV_REST_API_URL / KV_REST_API_TOKEN are also accepted). Redeploy after connection. Without storage configured, signup returns an explicit error and does not pretend to save or redirect. No database credentials belong in browser code. Personal data stays in Redis and authenticated responses use Cache-Control: no-store.
+Project: get-called-to-code. Firestore stores records in signups. The server authenticates using Firebase Admin; public browser database access is unnecessary. Keep the production-mode Firestore rules denying browser reads and writes (see firestore.rules). This rules file is a reference; it is not automatically deployed by Vercel.
+
+In Firebase Project settings → Service accounts, generate a private key. In Vercel project settings → Environment Variables, add FIREBASE_SERVICE_ACCOUNT_JSON with the entire downloaded JSON as a sensitive server environment value for Production. Never commit the key file or paste it into chat. Redeploy after adding the value.
+
+Signup saves full name, email, phone, and signup date before redirecting to the Base44 affiliate URL. /manager uses the requested password 28 (override with MANAGER_PASSWORD) to list signups and download Excel. Responses use no-store; browser code never receives Firebase credentials. Rate counters use signupRateLimits; configure Firestore TTL on expiresAt for automatic cleanup.
+
+Firestore provisioning and a connected service account are required before real submissions can succeed.
