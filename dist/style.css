@@ -21,4 +21,11 @@ main{max-width:1240px;margin:35px auto 0;padding:0 45px 40px;grid-template-colum
 /* Landscape portrait treatment, independent of signup arch. */
 .art-panel{border-radius:0;min-height:0;aspect-ratio:4/3;align-self:center;width:100%;overflow:hidden}.campaign-photo{object-position:center center}.photo-wordmark{font-size:28px;bottom:24px}@media(max-width:760px){.art-panel{border-radius:0;min-height:0;aspect-ratio:4/3;margin-top:28px}.photo-wordmark{font-size:26px;bottom:20px}}
 
+main{grid-template-columns:1fr;max-width:900px;padding:0 45px 0}.hero-copy{grid-column:1;max-width:560px;width:100%;margin:auto}.card{grid-column:1;grid-row:2;max-width:560px;width:100%;margin:auto}.color-panel{grid-column:1;grid-row:3;background:#e6c2bd;min-height:180px;margin:38px calc((min(900px,100vw) - 90px - 100vw)/2) 0}.art-panel{display:none}footer{background:#e6c2bd;max-width:none;border:0}@media(max-width:760px){main{max-width:900px;padding:0 20px}.color-panel{margin:28px -20px 0;min-height:140px}.hero-copy,.card{max-width:560px}}
+
+body{background:#fdfaf8}main{padding-bottom:35px}.color-panel{display:none}footer{background:#fdfaf8;border-top:1px solid #e5dcdf}
+main{padding-bottom:180px}@media(max-width:760px){main{padding-bottom:140px}}
+main{padding-bottom:340px}@media(max-width:760px){main{padding-bottom:280px}}
+.hero-copy,.chapter-panel,.chapter-panel h1,.hero-copy .intro,.card,.card label,.card input,.card input::placeholder,.card button,#status,footer{text-align:center}.hero-copy .intro{margin-left:auto;margin-right:auto}
+
 .manager{display:block;max-width:1100px;margin:30px auto;padding:20px 30px;text-align:center}.manager h1{font-size:44px}.manager input{max-width:330px}.manager button{width:auto;margin:15px 8px}.table-wrap{overflow:auto}table{text-align:left;width:100%;border-collapse:collapse;font-size:14px}td,th{padding:12px;border-bottom:1px solid #ddd3d7;white-space:nowrap}
