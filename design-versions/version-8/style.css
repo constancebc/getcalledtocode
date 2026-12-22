@@ -27,3 +27,6 @@ body{background:#fdfaf8}main{padding-bottom:35px}.color-panel{display:none}foote
 main{padding-bottom:180px}@media(max-width:760px){main{padding-bottom:140px}}
 main{padding-bottom:340px}@media(max-width:760px){main{padding-bottom:280px}}
 .hero-copy,.chapter-panel,.chapter-panel h1,.hero-copy .intro,.card,.card label,.card input,.card input::placeholder,.card button,#status,footer{text-align:center}.hero-copy .intro{margin-left:auto;margin-right:auto}
+
+/* Center the heading and introduction inside the curved top. */
+.hero-copy{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:280px;padding:48px 30px 30px;text-align:center}.chapter-panel{width:100%;padding:0 0 18px;margin:0 auto;text-align:center}.chapter-panel h1{width:100%;text-align:center}.hero-copy .intro{margin:0 auto;text-align:center}.chapter-accent{margin:0 0 16px}@media(max-width:760px){.hero-copy{min-height:265px;padding:42px 24px 28px}.chapter-panel{padding-bottom:18px}}
