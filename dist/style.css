@@ -11,3 +11,5 @@ header{max-width:1240px;margin:auto;text-align:left;padding:30px 48px;border-bot
 .card{box-shadow:none;border:0;border-left:1px solid var(--line);background:transparent;padding:0 0 0 45px}main{gap:60px;padding-top:65px;padding-bottom:55px}h1{font-size:clamp(58px,6.3vw,82px);margin-top:0}.hero-copy{padding-top:20px}.steps{margin-top:20px;padding-top:27px}.steps ol{gap:30px}.steps li b span{margin:0 5px 0 0;font-size:16px;vertical-align:baseline}.card button{margin-top:28px}.intro{max-width:340px}header img{width:215px}@media(max-width:760px){main{gap:24px;padding-top:28px}.hero-copy{padding-top:0}h1{font-size:58px;margin-bottom:20px}.card{padding:0;border:0}.card label:first-of-type{margin-top:12px}.steps{margin-top:8px}.steps li{padding:7px 0}.steps ol{margin-bottom:0}}
 
 .inline-emoji{font:normal 25px/1 Arial;letter-spacing:0;vertical-align:middle;white-space:nowrap}.form-heart{display:block;font-size:23px;line-height:1;margin:0 0 8px}@media(max-width:760px){.form-heart{margin:0 0 18px}}
+
+.form-heart{color:var(--rose);font-size:29px}
