@@ -30,3 +30,5 @@ main{padding-bottom:340px}@media(max-width:760px){main{padding-bottom:280px}}
 
 /* Center the heading and introduction inside the curved top. */
 .hero-copy{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:280px;padding:48px 30px 30px;text-align:center}.chapter-panel{width:100%;padding:0 0 18px;margin:0 auto;text-align:center}.chapter-panel h1{width:100%;text-align:center}.hero-copy .intro{margin:0 auto;text-align:center}.chapter-accent{margin:0 0 16px}@media(max-width:760px){.hero-copy{min-height:265px;padding:42px 24px 28px}.chapter-panel{padding-bottom:18px}}
+
+.card label,.card input,.card input::placeholder{text-align:left}.card button{text-align:center}
